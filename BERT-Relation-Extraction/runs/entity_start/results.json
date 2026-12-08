@@ -1,0 +1,25 @@
+{
+  "representation": "entity_start",
+  "best_epoch": 2,
+  "best_dev_accuracy": 0.81625,
+  "test": {
+    "accuracy": 0.8133971291866029,
+    "macro_f1_19": 0.7786685728200406,
+    "micro_f1_19": 0.8133971291866029,
+    "semeval_macro_f1_9_excluding_other": 0.8571361492427747,
+    "n_samples": 2717,
+    "loss": 0.586517905416759
+  },
+  "test_evaluation_count": 1,
+  "baseline_accuracy_threshold": 0.74,
+  "accuracy_above_threshold": true,
+  "amp_skipped_optimizer_steps": 4,
+  "timing": {
+    "start_beijing": "2026-12-08T20:10:13+08:00",
+    "end_beijing": "2026-12-08T20:11:02+08:00",
+    "training_and_dev_seconds": 42.338,
+    "final_test_seconds": 2.694,
+    "total_seconds": 48.989
+  },
+  "peak_cuda_allocated_bytes": 1003934208
+}

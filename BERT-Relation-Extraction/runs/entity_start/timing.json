@@ -1,0 +1,7 @@
+{
+  "start_beijing": "2026-12-08T20:10:13+08:00",
+  "end_beijing": "2026-12-08T20:11:02+08:00",
+  "training_and_dev_seconds": 42.338,
+  "final_test_seconds": 2.694,
+  "total_seconds": 48.989
+}

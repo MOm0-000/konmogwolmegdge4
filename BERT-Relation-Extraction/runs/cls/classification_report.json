@@ -1,0 +1,129 @@
+{
+  "Component-Whole(e2,e1)": {
+    "precision": 0.8057553956834532,
+    "recall": 0.7466666666666667,
+    "f1-score": 0.7750865051903114,
+    "support": 150.0
+  },
+  "Other": {
+    "precision": 0.6047058823529412,
+    "recall": 0.566079295154185,
+    "f1-score": 0.5847554038680318,
+    "support": 454.0
+  },
+  "Instrument-Agency(e2,e1)": {
+    "precision": 0.7983193277310925,
+    "recall": 0.7089552238805971,
+    "f1-score": 0.7509881422924901,
+    "support": 134.0
+  },
+  "Member-Collection(e1,e2)": {
+    "precision": 0.6875,
+    "recall": 0.6875,
+    "f1-score": 0.6875,
+    "support": 32.0
+  },
+  "Cause-Effect(e2,e1)": {
+    "precision": 0.875,
+    "recall": 0.9381443298969072,
+    "f1-score": 0.9054726368159204,
+    "support": 194.0
+  },
+  "Entity-Destination(e1,e2)": {
+    "precision": 0.9003436426116839,
+    "recall": 0.9003436426116839,
+    "f1-score": 0.9003436426116839,
+    "support": 291.0
+  },
+  "Content-Container(e1,e2)": {
+    "precision": 0.8616352201257862,
+    "recall": 0.8954248366013072,
+    "f1-score": 0.8782051282051282,
+    "support": 153.0
+  },
+  "Message-Topic(e1,e2)": {
+    "precision": 0.8990384615384616,
+    "recall": 0.8904761904761904,
+    "f1-score": 0.8947368421052632,
+    "support": 210.0
+  },
+  "Product-Producer(e2,e1)": {
+    "precision": 0.8294573643410853,
+    "recall": 0.8699186991869918,
+    "f1-score": 0.8492063492063492,
+    "support": 123.0
+  },
+  "Member-Collection(e2,e1)": {
+    "precision": 0.7916666666666666,
+    "recall": 0.945273631840796,
+    "f1-score": 0.8616780045351474,
+    "support": 201.0
+  },
+  "Entity-Origin(e1,e2)": {
+    "precision": 0.8212765957446808,
+    "recall": 0.9146919431279621,
+    "f1-score": 0.8654708520179372,
+    "support": 211.0
+  },
+  "Cause-Effect(e1,e2)": {
+    "precision": 0.8881118881118881,
+    "recall": 0.9477611940298507,
+    "f1-score": 0.9169675090252708,
+    "support": 134.0
+  },
+  "Component-Whole(e1,e2)": {
+    "precision": 0.8951048951048951,
+    "recall": 0.7901234567901234,
+    "f1-score": 0.839344262295082,
+    "support": 162.0
+  },
+  "Message-Topic(e2,e1)": {
+    "precision": 0.8723404255319149,
+    "recall": 0.803921568627451,
+    "f1-score": 0.8367346938775511,
+    "support": 51.0
+  },
+  "Product-Producer(e1,e2)": {
+    "precision": 0.8301886792452831,
+    "recall": 0.8148148148148148,
+    "f1-score": 0.822429906542056,
+    "support": 108.0
+  },
+  "Entity-Origin(e2,e1)": {
+    "precision": 0.95,
+    "recall": 0.8085106382978723,
+    "f1-score": 0.8735632183908046,
+    "support": 47.0
+  },
+  "Content-Container(e2,e1)": {
+    "precision": 0.8461538461538461,
+    "recall": 0.8461538461538461,
+    "f1-score": 0.8461538461538461,
+    "support": 39.0
+  },
+  "Instrument-Agency(e1,e2)": {
+    "precision": 0.7142857142857143,
+    "recall": 0.45454545454545453,
+    "f1-score": 0.5555555555555556,
+    "support": 22.0
+  },
+  "Entity-Destination(e2,e1)": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 1.0
+  },
+  "accuracy": 0.813029076186971,
+  "macro avg": {
+    "precision": 0.782678105538389,
+    "recall": 0.7647002859317211,
+    "f1-score": 0.7707469736151805,
+    "support": 2717.0
+  },
+  "weighted avg": {
+    "precision": 0.8107171379330191,
+    "recall": 0.813029076186971,
+    "f1-score": 0.8101520693129968,
+    "support": 2717.0
+  }
+}
