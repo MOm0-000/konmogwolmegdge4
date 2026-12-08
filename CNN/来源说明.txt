@@ -1,0 +1,13 @@
+本目录基于课程原始“关系抽取实验/关系预测/CNN”代码整理。
+保留模型的forward课堂填空任务，以及有/无位置特征PF的对比要求。
+
+参考论文：Zeng et al. (2014), Relation Classification via Convolutional Deep Neural Network.
+https://aclanthology.org/C14-1220/
+本课程骨架是句子级CNN，不包含论文中的所有额外词汇/WordNet特征分支。
+
+数据：SemEval-2010 Task 8，随原课程材料提供的8000条训练、2717条测试及19方向类别映射。
+官方评分程序：scorer/semeval2010_task8_scorer-v1.2.pl，原发布说明保留在scorer/README.txt。
+词向量：HLBL 50维，原作者与训练信息保留在embedding/source_README.txt。
+
+整理涉及运行路径、Windows数据加载、验证集划分、评估口径、结果保存和PAD处理。
+原先验证集与测试集混用已改为仅从训练数据划分验证集；详情见使用说明.txt。

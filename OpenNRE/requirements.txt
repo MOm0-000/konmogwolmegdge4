@@ -1,0 +1,2 @@
+# Course dependencies are maintained at RE-code/requirements.txt.
+-r ../requirements.txt

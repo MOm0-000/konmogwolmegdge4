@@ -1,0 +1,59 @@
+实验4第三部分：预训练模型关系抽取
+
+本目录沿用原实验的SemEval2010 Task 8、ALBERT-base-v2和实体标记比较任务。
+使用现代Transformers接口替换旧版模型内部实现，避免安装旧torch和spaCy环境。
+原始代码目录名称保留，实际训练模型为ALBERT，不是实验3使用的中文BERT。
+
+一、运行位置
+激活课程Conda环境，进入本文件所在目录。
+依赖使用学生包RE-code目录中的统一requirements.txt。
+模型已放在models/albert-base-v2，数据已放在data中，运行时不需要联网下载。
+
+二、基线实验
+python main_task.py --representation entity_start
+
+默认训练3轮，最大长度512，batch-size=8，accum-steps=8，有效批次大小64。
+自动选择可用的CUDA，否则使用CPU；CUDA模式默认开启AMP。
+从8000条训练数据固定划分7200条训练、800条验证，按验证集accuracy选择模型。
+选模结束后才对2717条测试数据评估，报告results.json中test.accuracy。
+基线要求accuracy大于0.74；小数乘100为百分数。
+
+默认输出在runs/entity_start：
+best_model.pt：验证集选出的模型参数。
+config.json、split.json：实际设置与训练/验证划分。
+training_history.json、events.jsonl：训练过程。
+results.json：测试指标及运行汇总。
+predictions.jsonl、predicted_result.txt：全部测试预测。
+classification_report.json：逐类分类报告。
+timing.json：训练及验证、最终测试与总耗时。
+tokenizer：包含四个实体标记的分词器。
+
+三、CLS对照实验
+修改src/model/ALBERT/modeling_albert.py中的两处TODO：
+1. 按CLS表示的维度调整分类层。
+2. 选择每个样本的CLS表示。
+两组都保留输入中的[E1]、[/E1]、[E2]、[/E2]实体标记。
+保留fork_rng，避免更换分类层维度时改变实体标记的随机初始化。
+修改完成后执行：
+python main_task.py --representation cls
+
+结果独立保存到runs/cls。保持两组数据划分、种子、训练轮次等设置一致。
+未完成TODO时，CLS模式会明确报错，这是需要完成的课堂任务。
+基线模型已保存后再改代码；不要覆盖第一组输出。
+
+四、重复运行与提交
+程序先检查模型初始化与一次前向传播；TODO报错后，补全代码可用原命令重试。
+旧版本若只留下config.json、split.json和tokenizer，也可以重试；已有训练记录或模型的目录仍禁止覆盖。
+重新训练可指定新目录，例如：
+python main_task.py --representation entity_start --run-dir runs/entity_start_repeat
+
+提交src/model/ALBERT/modeling_albert.py的基线版、CLS版两份代码，并注明版本。
+报告填写两组测试accuracy、结果截图和比较分析；若调整了参数，请注明。耗时可选填。
+不要将训练accuracy写成测试accuracy；CLS对照组不单独设置0.74达标线。
+
+五、资源来源
+模型：https://huggingface.co/albert/albert-base-v2
+原实验参考代码：https://github.com/plkmo/BERT-Relation-Extraction
+数据：课程提供的SemEval2010 Task 8原始训练及测试文本。
+resource_manifest.json记录模型下载地址、版本、文件大小和SHA256。
+输入已经含实体位置，不需要spaCy自动识别实体，也不需要MTB预训练或FewRel任务。

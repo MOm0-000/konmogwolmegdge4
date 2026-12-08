@@ -1,0 +1,19 @@
+# Large files
+/CNN/embedding/hlbl-embeddings-scaled.EMBEDDING_SIZE=50.txt
+/OpenNRE/resources/nyt10m/nyt10m_train.txt
+/OpenNRE/resources/opennre_glove/glove.6B.50d_mat.npy
+/BERT-Relation-Extraction/models/albert-base-v2/pytorch_model.bin
+
+# Model weights
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Training outputs
+checkpoints/

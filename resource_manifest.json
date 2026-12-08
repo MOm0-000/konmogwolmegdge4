@@ -1,0 +1,99 @@
+{
+  "revisions": {
+    "OpenNRE": "8e42fd712f2ab01b48a7e7c4cb2bdea45ec6ff9a",
+    "ALBERT": "8e2f239c5f8a2c0f253781ca60135db913e5c80c"
+  },
+  "files": [
+    {
+      "group": "nyt10m",
+      "path": "OpenNRE/resources/nyt10m/nyt10m_rel2id.json",
+      "url": "https://thunlp.oss-cn-qingdao.aliyuncs.com/opennre/benchmark/nyt10m/nyt10m_rel2id.json",
+      "bytes": 902,
+      "sha256": "c6996ba3f1491bc5ca887fdec2e38f46b81420eab41f805727ebaf5fc757d5c8"
+    },
+    {
+      "group": "albert_model",
+      "path": "BERT-Relation-Extraction/models/albert-base-v2/config.json",
+      "url": "https://huggingface.co/albert/albert-base-v2/resolve/8e2f239c5f8a2c0f253781ca60135db913e5c80c/config.json",
+      "bytes": 684,
+      "sha256": "f5b7ef285a15ebbc7043b23284e60ac6f6de8d0a6051e282dfdf81da9351dc03"
+    },
+    {
+      "group": "albert_model",
+      "path": "BERT-Relation-Extraction/models/albert-base-v2/spiece.model",
+      "url": "https://huggingface.co/albert/albert-base-v2/resolve/8e2f239c5f8a2c0f253781ca60135db913e5c80c/spiece.model",
+      "bytes": 760289,
+      "sha256": "fefb02b667a6c5c2fe27602d28e5fb3428f66ab89c7d6f388e7c8d44a02d0336"
+    },
+    {
+      "group": "nyt10m",
+      "path": "OpenNRE/resources/nyt10m/nyt10m_train.txt",
+      "url": "https://thunlp.oss-cn-qingdao.aliyuncs.com/opennre/benchmark/nyt10m/nyt10m_train.txt",
+      "bytes": 162337081,
+      "sha256": "33900650c692279adbe0a041b5c6a90e9216c905c73975905a04669695f7f2af"
+    },
+    {
+      "group": "nyt10m",
+      "path": "OpenNRE/resources/nyt10m/nyt10m_val.txt",
+      "url": "https://thunlp.oss-cn-qingdao.aliyuncs.com/opennre/benchmark/nyt10m/nyt10m_val.txt",
+      "bytes": 18031002,
+      "sha256": "614aa5be9dd678d146cf8d44029e4c993f82add560ef7c00dfcb366416bed18c"
+    },
+    {
+      "group": "albert_model",
+      "path": "BERT-Relation-Extraction/models/albert-base-v2/tokenizer.json",
+      "url": "https://huggingface.co/albert/albert-base-v2/resolve/8e2f239c5f8a2c0f253781ca60135db913e5c80c/tokenizer.json",
+      "bytes": 1312669,
+      "sha256": "6e2aa3d5ca4c6841bc36a5028179cb4d63c129931fa18fce38fdb38cec4d2ac3"
+    },
+    {
+      "group": "nyt10m",
+      "path": "OpenNRE/resources/nyt10m/nyt10m_test.txt",
+      "url": "https://thunlp.oss-cn-qingdao.aliyuncs.com/opennre/benchmark/nyt10m/nyt10m_test.txt",
+      "bytes": 4353968,
+      "sha256": "c703fcfef492bda6bb7b8a244eb4755415f04a86f53ab96ea16eb2ff9d431ad9"
+    },
+    {
+      "group": "albert_model",
+      "path": "BERT-Relation-Extraction/models/albert-base-v2/tokenizer_config.json",
+      "url": "https://huggingface.co/albert/albert-base-v2/resolve/8e2f239c5f8a2c0f253781ca60135db913e5c80c/tokenizer_config.json",
+      "bytes": 25,
+      "sha256": "994f46754c5bf4014f1aa92d34b1374319c3a6b3f702105cd5b742beaecd18ce"
+    },
+    {
+      "group": "opennre_glove",
+      "path": "OpenNRE/resources/opennre_glove/glove.6B.50d_mat.npy",
+      "url": "https://thunlp.oss-cn-qingdao.aliyuncs.com/opennre/pretrain/glove/glove.6B.50d_mat.npy",
+      "bytes": 80000128,
+      "sha256": "c746c1ffb4dc44ff5531973d1323fa224d40859a97ab07faf237b7bd8a7ebbe1"
+    },
+    {
+      "group": "opennre_glove",
+      "path": "OpenNRE/resources/opennre_glove/glove.6B.50d_word2id.json",
+      "url": "https://thunlp.oss-cn-qingdao.aliyuncs.com/opennre/pretrain/glove/glove.6B.50d_word2id.json",
+      "bytes": 7691497,
+      "sha256": "d496490b55412a82afd3c5e88081e89b8f4a5911abe4a7ab2a6af1ec41d52e73"
+    },
+    {
+      "group": "albert_model",
+      "path": "BERT-Relation-Extraction/models/albert-base-v2/pytorch_model.bin",
+      "url": "https://huggingface.co/albert/albert-base-v2/resolve/8e2f239c5f8a2c0f253781ca60135db913e5c80c/pytorch_model.bin",
+      "bytes": 47376696,
+      "sha256": "46704a4f59d6665d1f0c4fe5cda17dd6308beead11193d7572641166df070299"
+    },
+    {
+      "group": "cnn_hlbl_embedding_readme",
+      "path": "CNN/embedding/source_README.txt",
+      "url": "https://www.kaggle.com/api/v1/datasets/download/alvations/turian-embeddings/hlbl-embeddings-acl2010%2Fhlbl-embeddings-ACL2010%2FREADME.txt",
+      "bytes": 1159,
+      "sha256": "de3871981b87c3a781be297605cd1eb8154a3a458393c428dc193b6dd15cfe0a"
+    },
+    {
+      "bytes": 203385636,
+      "sha256": "d7bbd0a482841825ae4857007c7ee5837f05459c0cd48d489a4d7c3fbc84b15a",
+      "source_status": "Exact HLBL scaled 50d filename from Kaggle alvations/turian-embeddings mirror; publisher S3 404; cannot compare against course Baidu archive hash.",
+      "path": "CNN/embedding/hlbl-embeddings-scaled.EMBEDDING_SIZE=50.txt",
+      "source_url": "https://www.kaggle.com/api/v1/datasets/download/alvations/turian-embeddings/hlbl-embeddings-acl2010%2Fhlbl-embeddings-ACL2010%2Fhlbl-embeddings-scaled.EMBEDDING_SIZE%3D50.txt.gz"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# -*- coding: utf-8 -*-
+# 实验4统一参考环境：Windows 64 位，Python 3.10.22，pip 24.0。
+# 在已激活的 Conda 环境及本文件所在目录运行：
+# python -m pip install -r requirements.txt
+# python -m pip check
+# PyTorch 使用 CUDA 12.4 构建；无可用 CUDA 时可由课程代码选择 CPU。
+# 课程已提供 OpenNRE 源码，不要另装同名第三方包。
+
+--index-url https://pypi.tuna.tsinghua.edu.cn/simple
+--extra-index-url https://download.pytorch.org/whl/cu124
+
+torch==2.6.0+cu124
+numpy==1.24.4
+scipy==1.10.1
+scikit-learn==1.1.3
+transformers==4.27.4
+huggingface-hub==0.36.2
+tokenizers==0.13.3
+sentencepiece==0.2.0
+nltk==3.9.2
+six==1.17.0
+tqdm==4.67.3

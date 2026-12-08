@@ -1,0 +1,36 @@
+实验4参考环境
+
+适用：Windows 64 位，Python 3.10.22，PyTorch 2.6.0（CUDA 12.4）。
+建议使用独立的 Conda 环境。以下命令均为单行，可在 Anaconda Prompt 或已初始化 Conda 的 PowerShell 中执行。
+先打开终端，进入本说明所在的 RE-code 文件夹。若已建好 lab4-course 环境，跳过创建步骤。
+
+1. 创建并激活环境
+
+conda create -n lab4-course --override-channels -c https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main python=3.10.22 pip=24.0 -y
+conda env config vars set -n lab4-course PYTHONNOUSERSITE=1
+conda activate lab4-course
+
+2. 核对 Python 后安装依赖
+
+python -c "import sys,site; print(sys.executable); print(site.ENABLE_USER_SITE)"
+python -m pip --version
+python -m pip install -r requirements.txt
+
+Python 与 pip 的路径应包含 envs\lab4-course；用户包开关应为 False。
+requirements.txt 已指定所需版本及下载源，PyTorch 下载量较大，请等待安装结束。
+
+3. 检查环境
+
+python -m pip check
+python -c "import sklearn,scipy; import torch; import numpy,transformers,sentencepiece,nltk; print('依赖导入成功'); print('PyTorch:',torch.__version__); print('CUDA:',torch.cuda.is_available()); print(torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'CPU')"
+python -c "from transformers import AlbertModel,AlbertTokenizer; print('ALBERT接口导入成功')"
+
+预期出现 No broken requirements found.、依赖导入成功、2.6.0+cu124 和 ALBERT接口导入成功。
+使用 NVIDIA 显卡且驱动可用时，CUDA 应为 True；否则课程代码可选择 CPU，但训练较慢。
+
+4. 运行实验
+
+按指导书分别进入 CNN、OpenNRE 和 BERT-Relation-Extraction 目录运行。
+本包已提供课程使用的 OpenNRE 源码，无需另外安装 open-nre，也不要用旧仓库的 requirements.txt 覆盖本环境。
+当前实验使用文本中已标注的实体，不需要安装 spaCy 或下载 en_core_web_lg。
+CNN 的前向传播和 ALBERT 的 CLS 改写属于学生任务，环境检查通过不代表这些任务已经完成。

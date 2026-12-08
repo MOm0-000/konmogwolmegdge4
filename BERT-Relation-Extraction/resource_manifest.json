@@ -1,0 +1,48 @@
+{
+  "model": "albert/albert-base-v2",
+  "revision": "8e2f239c5f8a2c0f253781ca60135db913e5c80c",
+  "files": [
+    {
+      "path": "models/albert-base-v2/config.json",
+      "bytes": 684,
+      "sha256": "f5b7ef285a15ebbc7043b23284e60ac6f6de8d0a6051e282dfdf81da9351dc03",
+      "url": "https://huggingface.co/albert/albert-base-v2/resolve/8e2f239c5f8a2c0f253781ca60135db913e5c80c/config.json"
+    },
+    {
+      "path": "models/albert-base-v2/pytorch_model.bin",
+      "bytes": 47376696,
+      "sha256": "46704a4f59d6665d1f0c4fe5cda17dd6308beead11193d7572641166df070299",
+      "url": "https://huggingface.co/albert/albert-base-v2/resolve/8e2f239c5f8a2c0f253781ca60135db913e5c80c/pytorch_model.bin"
+    },
+    {
+      "path": "models/albert-base-v2/spiece.model",
+      "bytes": 760289,
+      "sha256": "fefb02b667a6c5c2fe27602d28e5fb3428f66ab89c7d6f388e7c8d44a02d0336",
+      "url": "https://huggingface.co/albert/albert-base-v2/resolve/8e2f239c5f8a2c0f253781ca60135db913e5c80c/spiece.model"
+    },
+    {
+      "path": "models/albert-base-v2/tokenizer.json",
+      "bytes": 1312669,
+      "sha256": "6e2aa3d5ca4c6841bc36a5028179cb4d63c129931fa18fce38fdb38cec4d2ac3",
+      "url": "https://huggingface.co/albert/albert-base-v2/resolve/8e2f239c5f8a2c0f253781ca60135db913e5c80c/tokenizer.json"
+    },
+    {
+      "path": "models/albert-base-v2/tokenizer_config.json",
+      "bytes": 25,
+      "sha256": "994f46754c5bf4014f1aa92d34b1374319c3a6b3f702105cd5b742beaecd18ce",
+      "url": "https://huggingface.co/albert/albert-base-v2/resolve/8e2f239c5f8a2c0f253781ca60135db913e5c80c/tokenizer_config.json"
+    },
+    {
+      "path": "data/TRAIN_FILE.TXT",
+      "bytes": 1397759,
+      "sha256": "c22fee88957d245a4b1650c6743eb8c594dcdeffc6a2aa1fa6cced059eebf0e3",
+      "source": "SemEval2010 Task 8 supplied course data"
+    },
+    {
+      "path": "data/TEST_FILE_FULL.TXT",
+      "bytes": 473888,
+      "sha256": "9ec7a35d5582b4da0fb72aa55a6121bc414ade573459e1dcf68bf189f8c18ae8",
+      "source": "SemEval2010 Task 8 supplied course data"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+实验4第二部分：远程监督关系抽取
+
+先按RE-code/环境配置说明.txt安装统一环境，再进入本目录。
+本包已经提供OpenNRE源码、NYT10m和GloVe，不需要执行setup.py或另装open-nre。
+requirements-upstream.txt与README.md来自上游，仅作来源参考；课程安装使用RE-code/requirements.txt。
+
+必做：
+python train.py --encoder cnn --aggr att --epochs 3
+python train.py --encoder cnn --aggr avg --epochs 3
+
+选做：
+python train.py --encoder pcnn --aggr att --epochs 3
+python train.py --encoder pcnn --aggr avg --epochs 3
+
+这些是单行Python命令，Anaconda Prompt和PowerShell均可使用，不需要Bash。
+默认batch-size=160、seed=42、lr=0.1、max_length=128。
+自动使用CUDA，否则使用CPU；可明确指定--device cuda或--device cpu。
+3轮是课堂参考配置；如调整训练轮数，两种聚合方式应使用同样设置，并写入报告。
+
+本地资源：
+resources/nyt10m/nyt10m_train.txt
+resources/nyt10m/nyt10m_val.txt
+resources/nyt10m/nyt10m_test.txt
+resources/nyt10m/nyt10m_rel2id.json
+resources/opennre_glove/glove.6B.50d_mat.npy
+resources/opennre_glove/glove.6B.50d_word2id.json
+
+首次运行在cache目录生成分词缓存，后续复用。CNN与PCNN使用各自的缓存。
+训练用验证集PR-AUC选择模型，再对测试集推理。所有句子包均保留，没有抽样缩小数据集。
+
+默认输出分别为runs/cnn_att、runs/cnn_avg、runs/pcnn_att、runs/pcnn_avg。
+summary.json中的test.auc为PR-AUC，test.micro_f1为非NA关系事实、固定阈值0.5的micro-F1。
+test.max_micro_f1是测试曲线上阈值扫描的描述性结果，不替代固定阈值的F1。
+记录total_seconds时注明是否包含首次缓存构建。
+best.pt为验证集选中的模型，run_config.json记录配置，epoch_*.json记录训练和验证。
+test_pr_curve.npz包含测试分数、标签、precision、recall和关系ID，可用于画图。
+
+已有best.pt的目录不允许覆盖。重复实验请指定新目录，例如：
+python train.py --encoder cnn --aggr att --epochs 3 --output-dir runs/cnn_att_repeat
+
+源码来源：https://github.com/thunlp/OpenNRE
+固定版本：8e42fd712f2ab01b48a7e7c4cb2bdea45ec6ff9a
+保留上游LICENSE；train.py与bag_batches.py为课程提供的Windows训练与计时入口。

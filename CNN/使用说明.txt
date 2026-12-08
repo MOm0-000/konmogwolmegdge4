@@ -1,0 +1,45 @@
+实验4第一部分：基于卷积神经网络的关系抽取
+
+在 RE-code/CNN 目录打开终端，先激活课程环境。
+
+1. 阅读 model.py，在 forward 中补全原论文对应的前向传播，删除提示用的 NotImplementedError。
+   编码、卷积、最大池化等辅助方法已经提供；补全后应输出 batch_size × 19 的 logits。
+2. 保留位置特征完成基线：
+   python run.py --model_name cnn_pf
+3. 备份完成的基线 model.py，另存到自己的提交目录。
+   修改 model.py 去除 PF，并同步调整卷积输入宽度。只改模型，其他训练设置保持一致。
+4. 运行去除 PF 的对比组：
+   python run.py --model_name cnn_no_pf
+5. 各组结果保存在 output/对应model_name，避免覆盖另一组。
+   重新跑同一组时，换一个新的 --model_name。
+
+默认超参数：选择阶段20轮，batch_size=128，seed=5782，max_len=100。
+训练协议：从原8000条训练数据中固定划分7200条训练、800条验证；使用验证宏F1选择轮数，
+随后从相同初始词向量和随机种子重新训练全部8000条，训练轮数采用验证集选出的轮数。
+2717条测试数据只用于最后一次评估；不要根据测试结果反复挑选超参数。
+每组主要输出：
+  model.pkl                  最终模型权重
+  best_dev_model.pkl         验证集选择阶段的最佳模型
+  config.json / split.json   参数和固定划分
+  training_log.jsonl         每轮训练与验证记录
+  training_summary.json      所选轮数和训练协议
+  test_metrics.json          九类关系宏F1、accuracy及每类指标
+  predicted_result.txt       测试预测
+  gold_result.txt            对应金标准
+  timings.json               本次运行耗时
+
+F1口径：SemEval-2010 Task 8九类关系宏F1，判断方向，排除Other但保留F1=0的关系类别。
+报告按百分数填写：测试 F1（%）=程序输出的 macro_f1×100，例如0.7600填写76.00。
+原指导书仅要求有PF基线F1 > 74.43%，去PF组如实报告结果，不另设最低值。
+提交基线版和去PF版两份 model.py，注明版本；报告填写两组结果、截图和修改分析。
+
+CPU运行可增加 --cuda -1。单独测试已有权重时，须使用该权重对应的 model.py，例如：
+  python run.py --mode 0 --model_name cnn_pf
+测试会读取该组 config.json 中的训练参数，不覆盖原配置；测试配置和耗时分别保存为
+test_config.json、test_timings.json，原训练 timings.json 保留。测试指标与预测文件更新为本次结果。
+测试时可调整 --cuda、--batch_size；模型结构与预处理参数沿用训练配置。
+移动完整代码目录后，本包内资源自动随目录定位；外部资源位置改变时可指定 --data_dir、--embedding_path。
+词向量随包放在 embedding/；原始数据在 data/。无需另外执行 data/preprocess.py。
+scorer/ 保留官方Perl评分程序，可供教师复核；日常运行使用evaluate.py中的等价Python口径。
+如需官方复核，进入对应输出目录，执行：
+  perl ../../scorer/semeval2010_task8_scorer-v1.2.pl predicted_result.txt gold_result.txt
