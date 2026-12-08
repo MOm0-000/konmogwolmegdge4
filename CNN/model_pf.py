@@ -1,6 +1,7 @@
 #!/usr/bin/env python
 # -*- encoding: utf-8 -*-
 # @Version : Python 3.6
+# 实验4.1版本：CNN 基线：保留位置特征 PF
 
 import torch
 import torch.nn as nn
@@ -105,9 +106,10 @@ class CNN(nn.Module):
         pos1 = data[:, 1, :].view(-1, self.max_len)
         pos2 = data[:, 2, :].view(-1, self.max_len)
         mask = data[:, 3, :].view(-1, self.max_len)
-        # TODO 根据原论文补充：编码、卷积、最大池化、线性变换与激活。
-        # 第二组实验自行去除位置特征，并同步调整卷积输入宽度。
-        raise NotImplementedError('请先完成 model.py 中 forward 的课堂任务，再运行训练。')
-        sentence_feature = self.dropout(sentence_feature)
-        logits = self.dense(sentence_feature)
-        return logits
+
+        emb = self.encoder_layer(token, pos1, pos2)
+        conv = self.conv_layer(emb, mask)
+        pool = self.single_maxpool_layer(conv)
+        hidden = self.tanh(self.linear(pool))
+        hidden = self.dropout(hidden)
+        return self.dense(hidden)  # B*class_num, raw logits

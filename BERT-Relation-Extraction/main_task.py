@@ -19,7 +19,7 @@ import torch
 from torch.nn.utils.rnn import pad_sequence
 from torch.utils.data import DataLoader
 from transformers import AlbertTokenizer
-from src.model.ALBERT.modeling_albert import AlbertRelationClassifier
+from modeling_albert import AlbertRelationClassifier
 
 HERE = Path(__file__).resolve().parent
 MARKERS = ["[E1]", "[/E1]", "[E2]", "[/E2]"]
