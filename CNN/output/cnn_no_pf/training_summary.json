@@ -1,0 +1,9 @@
+{
+  "selected_epoch": 7,
+  "best_dev_macro_f1": 0.6498,
+  "selection_train_records": 7200,
+  "dev_records": 800,
+  "refit_full": true,
+  "final_training_records": 8000,
+  "selection_rule": "Earliest epoch with best dev macro F1; test never used for selection."
+}

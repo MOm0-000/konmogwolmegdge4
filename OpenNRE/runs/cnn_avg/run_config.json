@@ -1,0 +1,28 @@
+{
+  "seed": 42,
+  "epochs": 3,
+  "batch_size": 160,
+  "lr": 0.1,
+  "encoder": "cnn",
+  "device": "cuda",
+  "aggr": "avg",
+  "max_length": 128,
+  "full_bags": true,
+  "weight_decay": 1e-05,
+  "hidden_size": 230,
+  "started_at": "2026-12-08T19:45:27.642971+08:00",
+  "data": {
+    "train": {
+      "sentences": 417893,
+      "bags": 256709
+    },
+    "val": {
+      "sentences": 46422,
+      "bags": 36266
+    },
+    "test": {
+      "sentences": 11086,
+      "bags": 5174
+    }
+  }
+}

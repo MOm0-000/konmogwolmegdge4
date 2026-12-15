@@ -9,7 +9,7 @@ import torch
 from torch import nn
 from config import Config
 from utils import WordEmbeddingLoader, RelationLoader, SemEvalDataLoader
-from model import CNN
+from model_no_pf import CNN
 from evaluate import Eval, semeval_scores
 
 

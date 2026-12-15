@@ -1,0 +1,13 @@
+{
+  "epoch": 1,
+  "mean_train_loss": 0.383384354604778,
+  "training_seconds": 10.88803304099929,
+  "val_seconds": 0.49281805500140763,
+  "val": {
+    "auc": 0.13146048667352164,
+    "micro_f1": 0.0,
+    "max_micro_f1": 0.21820824249974047,
+    "positive_facts": 4062,
+    "entity_pairs": 36266
+  }
+}

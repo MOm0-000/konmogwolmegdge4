@@ -1,0 +1,23 @@
+{
+  "status": "completed",
+  "best_epoch": 3,
+  "best_validation": {
+    "auc": 0.33638599149482945,
+    "micro_f1": 0.05850178359096314,
+    "max_micro_f1": 0.3719019218025182,
+    "positive_facts": 4062,
+    "entity_pairs": 36266
+  },
+  "test": {
+    "auc": 0.4496554732950926,
+    "micro_f1": 0.033736153071500505,
+    "max_micro_f1": 0.4643445516592139,
+    "positive_facts": 3899,
+    "entity_pairs": 5174
+  },
+  "test_seconds": 0.22689330000139307,
+  "total_seconds": 55.83111443799862,
+  "started_at": "2026-12-08T20:04:42.008582+08:00",
+  "finished_at": "2026-12-08T20:05:37.839698+08:00",
+  "metric_notes": "PR-AUC trapezoid on recalled facts, micro_f1 at fixed 0.5, max_micro_f1 on test curve for descriptive comparison."
+}

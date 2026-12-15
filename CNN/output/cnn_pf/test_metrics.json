@@ -1,0 +1,90 @@
+{
+  "macro_f1": 0.7663720047952549,
+  "accuracy": 0.72211998527788,
+  "relations": [
+    {
+      "family": 1,
+      "correct": 290,
+      "predicted": 347,
+      "gold": 328,
+      "precision": 0.8357348703170029,
+      "recall": 0.8841463414634146,
+      "f1": 0.8592592592592593
+    },
+    {
+      "family": 2,
+      "correct": 221,
+      "predicted": 317,
+      "gold": 312,
+      "precision": 0.6971608832807571,
+      "recall": 0.7083333333333334,
+      "f1": 0.7027027027027027
+    },
+    {
+      "family": 3,
+      "correct": 157,
+      "predicted": 196,
+      "gold": 192,
+      "precision": 0.8010204081632653,
+      "recall": 0.8177083333333334,
+      "f1": 0.8092783505154639
+    },
+    {
+      "family": 4,
+      "correct": 264,
+      "predicted": 333,
+      "gold": 292,
+      "precision": 0.7927927927927928,
+      "recall": 0.9041095890410958,
+      "f1": 0.8448
+    },
+    {
+      "family": 5,
+      "correct": 213,
+      "predicted": 274,
+      "gold": 258,
+      "precision": 0.7773722627737226,
+      "recall": 0.8255813953488372,
+      "f1": 0.8007518796992481
+    },
+    {
+      "family": 6,
+      "correct": 96,
+      "predicted": 143,
+      "gold": 156,
+      "precision": 0.6713286713286714,
+      "recall": 0.6153846153846154,
+      "f1": 0.6421404682274248
+    },
+    {
+      "family": 7,
+      "correct": 200,
+      "predicted": 267,
+      "gold": 233,
+      "precision": 0.7490636704119851,
+      "recall": 0.8583690987124464,
+      "f1": 0.8
+    },
+    {
+      "family": 8,
+      "correct": 194,
+      "predicted": 260,
+      "gold": 261,
+      "precision": 0.7461538461538462,
+      "recall": 0.7432950191570882,
+      "f1": 0.744721689059501
+    },
+    {
+      "family": 9,
+      "correct": 154,
+      "predicted": 213,
+      "gold": 231,
+      "precision": 0.7230046948356808,
+      "recall": 0.6666666666666666,
+      "f1": 0.6936936936936937
+    }
+  ],
+  "test_loss": 1.2241899263871958,
+  "test_records": 2717,
+  "metric": "SemEval nine-relation direction-aware macro F1, excluding Other"
+}
